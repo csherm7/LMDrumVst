@@ -1,0 +1,2 @@
+CMakeFiles/LMDrumController.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o: \
+  /Users/codysherman/Library/Application\ Support/Claude/local-agent-mode-sessions/5d40baf4-df13-4802-aced-d31f4bf282fb/59e1188d-9937-423a-a6f1-3c0f7b89249b/local_e2d2463e-af69-44d0-afdc-52aecca0e3f0/outputs/LMDrumController/build/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp

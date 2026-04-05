@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+9f26fdb8ba2e835f194c8aa0140017a3 LMDrumController_artefacts/JuceLibraryCode/LMDrumController_Standalone/PkgInfo
+258b78aa6bb50e7521b45ddab09d6579 LMDrumController_artefacts/JuceLibraryCode/LMDrumController_VST3/PkgInfo

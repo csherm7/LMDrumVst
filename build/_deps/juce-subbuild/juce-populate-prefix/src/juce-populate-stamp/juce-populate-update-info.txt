@@ -1,0 +1,7 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The patch step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+command (connected)=/opt/homebrew/bin/cmake;-Dcan_fetch=YES;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/codysherman/Library/Application Support/Claude/local-agent-mode-sessions/5d40baf4-df13-4802-aced-d31f4bf282fb/59e1188d-9937-423a-a6f1-3c0f7b89249b/local_e2d2463e-af69-44d0-afdc-52aecca0e3f0/outputs/LMDrumController/build/_deps/juce-subbuild/juce-populate-prefix/tmp/juce-populate-gitupdate.cmake
+command (disconnected)=/opt/homebrew/bin/cmake;-Dcan_fetch=NO;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/codysherman/Library/Application Support/Claude/local-agent-mode-sessions/5d40baf4-df13-4802-aced-d31f4bf282fb/59e1188d-9937-423a-a6f1-3c0f7b89249b/local_e2d2463e-af69-44d0-afdc-52aecca0e3f0/outputs/LMDrumController/build/_deps/juce-subbuild/juce-populate-prefix/tmp/juce-populate-gitupdate.cmake
+work_dir=/Users/codysherman/Library/Application Support/Claude/local-agent-mode-sessions/5d40baf4-df13-4802-aced-d31f4bf282fb/59e1188d-9937-423a-a6f1-3c0f7b89249b/local_e2d2463e-af69-44d0-afdc-52aecca0e3f0/outputs/LMDrumController/build/_deps/juce-src
